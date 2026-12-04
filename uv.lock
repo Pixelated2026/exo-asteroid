@@ -350,7 +350,7 @@ wheels = [
 
 [[package]]
 name = "datasets"
-version = "4.6.1"
+version = "5.0.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dill" },
@@ -368,9 +368,9 @@ dependencies = [
     { name = "tqdm" },
     { name = "xxhash" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d7/94/eb81c6fe32e9b6ef92223141b5a553aeff2e9456968424a8533cbe88f476/datasets-4.6.1.tar.gz", hash = "sha256:140ce500bc41939ff6ce995702d66b1f4b2ee7f117bb9b07512fab6804d4070a", size = 593865, upload-time = "2026-02-27T23:26:49.482Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0a/5b/836516269d4f618efe621661cfb6f9acc57e6f95265db3efaee48a5ffe04/datasets-5.0.1.tar.gz", hash = "sha256:ce22bb851efd7494f08aad33b940803784434f6e77763d00679a0dc45fcf686a", size = 641498, upload-time = "2026-07-28T11:09:12.016Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/37/f0/99fe6eb530c7ee9ee1faee48059eb8a6437f80c893a496b98a78864e0fc6/datasets-4.6.1-py3-none-any.whl", hash = "sha256:f53228e6dadc9f837037b1bf3051d7d8c054abbb3eb29f1f022926e08090e0da", size = 520667, upload-time = "2026-02-27T23:26:46.855Z" },
+    { url = "https://files.pythonhosted.org/packages/44/0b/98fc6eb83333508ca5f44c52b3e287ea8137a0ad582714e2cbc67a02154b/datasets-5.0.1-py3-none-any.whl", hash = "sha256:9fbf73688f8c18f7529b4fe592abd04015f81d1e58001e4bac73ffb2b39d7cc4", size = 559079, upload-time = "2026-07-28T11:09:10.266Z" },
 ]
 
 [[package]]
@@ -457,7 +457,7 @@ build = [
 ]
 mlx = [
     { name = "mflux" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
     { name = "mlx-lm" },
     { name = "mlx-vlm" },
@@ -470,7 +470,7 @@ mlx = [
 ]
 mlx-cpu = [
     { name = "mflux" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cpu') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cpu') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' and extra == 'extra-3-exo-mlx-cpu') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx-cpu", marker = "sys_platform == 'linux'" },
     { name = "mlx-lm" },
@@ -484,7 +484,7 @@ mlx-cpu = [
 ]
 mlx-cuda12 = [
     { name = "mflux" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx-cuda-12", marker = "sys_platform == 'linux'" },
     { name = "mlx-lm" },
@@ -499,7 +499,7 @@ mlx-cuda12 = [
 ]
 mlx-cuda13 = [
     { name = "mflux" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "(sys_platform != 'linux' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "(sys_platform == 'linux' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda12') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cpu' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-cuda13') or (extra == 'extra-3-exo-mlx-cuda12' and extra == 'extra-3-exo-mlx-none') or (extra == 'extra-3-exo-mlx-cuda13' and extra == 'extra-3-exo-mlx-none')" },
     { name = "mlx-cuda-13", marker = "sys_platform == 'linux'" },
     { name = "mlx-lm" },
@@ -750,11 +750,11 @@ wheels = [
 
 [[package]]
 name = "fsspec"
-version = "2026.1.0"
+version = "2026.6.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/d5/7d/5df2650c57d47c57232af5ef4b4fdbff182070421e405e0d62c6cdbfaa87/fsspec-2026.1.0.tar.gz", hash = "sha256:e987cb0496a0d81bba3a9d1cee62922fb395e7d4c3b575e57f547953334fe07b", size = 310496, upload-time = "2026-01-09T15:21:35.562Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/10/a1/ae4e3e5003468d6391d2c77b6fa1cd73bd5d13511d81c642d7b28ac90ed4/fsspec-2026.6.0.tar.gz", hash = "sha256:f5bac145310fe30e16e1471bd6840b2d990d609e872251d7e674241822abf01a", size = 313646, upload-time = "2026-06-16T01:57:28.105Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/01/c9/97cc5aae1648dcb851958a3ddf73ccd7dbe5650d95203ecb4d7720b4cdbf/fsspec-2026.1.0-py3-none-any.whl", hash = "sha256:cb76aa913c2285a3b49bdd5fc55b1d7c708d7208126b60f2eb8194fe1b4cbdcc", size = 201838, upload-time = "2026-01-09T15:21:34.041Z" },
+    { url = "https://files.pythonhosted.org/packages/e5/22/4222d7ddf3da30f363edaa98e329c2bce6c65497c9cb2810931c8b2c0fbc/fsspec-2026.6.0-py3-none-any.whl", hash = "sha256:02e0b71817df9b2169dc30a16832045764def1191b43dcff5bb85bdee212d2a1", size = 203949, upload-time = "2026-06-16T01:57:26.358Z" },
 ]
 
 [package.optional-dependencies]
@@ -1320,7 +1320,7 @@ dependencies = [
     { name = "hf-transfer" },
     { name = "huggingface-hub" },
     { name = "matplotlib" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
     { name = "numpy" },
     { name = "piexif" },
@@ -1350,7 +1350,7 @@ sdist = { url = "https://files.pythonhosted.org/packages/55/fa/96d4cc7ada2833571
 
 [[package]]
 name = "mlx"
-version = "0.32.4.dev20261125+36969c09"
+version = "0.32.4.dev20261204+36969c09"
 source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }
 resolution-markers = [
     "sys_platform == 'darwin'",
@@ -1421,7 +1421,7 @@ version = "0.32.3.dev16+g6b572ab1b"
 source = { git = "https://github.com/ml-explore/mlx-lm?rev=6b572ab1b531dd8fd2d13f6f36a89c2eccda18ea#6b572ab1b531dd8fd2d13f6f36a89c2eccda18ea" }
 dependencies = [
     { name = "jinja2" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
     { name = "numpy" },
     { name = "pillow" },
     { name = "protobuf" },
@@ -1438,7 +1438,7 @@ dependencies = [
     { name = "datasets" },
     { name = "fastapi" },
     { name = "miniaudio" },
-    { name = "mlx", version = "0.32.4.dev20261125+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
+    { name = "mlx", version = "0.32.4.dev20261204+36969c09", source = { git = "https://github.com/ml-explore/mlx.git?rev=36969c094354086e15d2a327a9c50feb20b9cf11#36969c094354086e15d2a327a9c50feb20b9cf11" }, marker = "sys_platform != 'linux'" },
     { name = "mlx", version = "0.32.4", source = { registry = "https://pypi.org/simple" }, marker = "sys_platform == 'linux'" },
     { name = "mlx-lm" },
     { name = "numpy" },
